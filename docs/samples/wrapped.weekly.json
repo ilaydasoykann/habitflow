@@ -1,0 +1,77 @@
+{
+  "from": "2026-12-06",
+  "to": "2026-12-12",
+  "completions": 24,
+  "scheduled": 30,
+  "rate": 80,
+  "days": [
+    {
+      "date": "2026-12-06",
+      "scheduled": 4,
+      "done": 3,
+      "rate": 75
+    },
+    {
+      "date": "2026-12-07",
+      "scheduled": 5,
+      "done": 5,
+      "rate": 100
+    },
+    {
+      "date": "2026-12-08",
+      "scheduled": 4,
+      "done": 4,
+      "rate": 100
+    },
+    {
+      "date": "2026-12-09",
+      "scheduled": 5,
+      "done": 4,
+      "rate": 80
+    },
+    {
+      "date": "2026-12-10",
+      "scheduled": 4,
+      "done": 3,
+      "rate": 75
+    },
+    {
+      "date": "2026-12-11",
+      "scheduled": 5,
+      "done": 4,
+      "rate": 80
+    },
+    {
+      "date": "2026-12-12",
+      "scheduled": 3,
+      "done": 1,
+      "rate": 33
+    }
+  ],
+  "bestDay": {
+    "date": "2026-12-07",
+    "weekday": 1,
+    "done": 5
+  },
+  "topHabit": {
+    "name": "Drink 2L water",
+    "icon": "droplet",
+    "color": "#14b8a6",
+    "count": 7
+  },
+  "streak": {
+    "habit": "Drink 2L water",
+    "icon": "droplet",
+    "days": 37
+  },
+  "xpGained": 1324,
+  "level": 55,
+  "avgMood": 4,
+  "avgEnergy": 3.2,
+  "moodLink": {
+    "habit": "Morning run",
+    "icon": "footprints",
+    "diff": 1
+  },
+  "newAchievements": []
+}

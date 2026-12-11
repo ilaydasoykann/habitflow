@@ -1,0 +1,102 @@
+{
+  "from": "2026-12-06",
+  "to": "2026-12-12",
+  "days": [
+    {
+      "date": "2026-12-06",
+      "scheduled": 4,
+      "done": 3,
+      "rate": 75
+    },
+    {
+      "date": "2026-12-07",
+      "scheduled": 5,
+      "done": 5,
+      "rate": 100
+    },
+    {
+      "date": "2026-12-08",
+      "scheduled": 4,
+      "done": 4,
+      "rate": 100
+    },
+    {
+      "date": "2026-12-09",
+      "scheduled": 5,
+      "done": 4,
+      "rate": 80
+    },
+    {
+      "date": "2026-12-10",
+      "scheduled": 4,
+      "done": 3,
+      "rate": 75
+    },
+    {
+      "date": "2026-12-11",
+      "scheduled": 5,
+      "done": 4,
+      "rate": 80
+    },
+    {
+      "date": "2026-12-12",
+      "scheduled": 3,
+      "done": 1,
+      "rate": 33
+    }
+  ],
+  "summary": {
+    "scheduled": 30,
+    "done": 24,
+    "rate": 80,
+    "previousRate": 83,
+    "delta": -3
+  },
+  "habits": [
+    {
+      "habitId": "h_run",
+      "name": "Morning run",
+      "icon": "footprints",
+      "color": "#16a37a",
+      "scheduled": 4,
+      "done": 3,
+      "rate": 75
+    },
+    {
+      "habitId": "h_read",
+      "name": "Read 20 pages",
+      "icon": "book",
+      "color": "#3b82f6",
+      "scheduled": 7,
+      "done": 4,
+      "rate": 57
+    },
+    {
+      "habitId": "h_water",
+      "name": "Drink 2L water",
+      "icon": "droplet",
+      "color": "#14b8a6",
+      "scheduled": 7,
+      "done": 7,
+      "rate": 100
+    },
+    {
+      "habitId": "h_study",
+      "name": "Deep study session",
+      "icon": "code",
+      "color": "#8b5cf6",
+      "scheduled": 5,
+      "done": 5,
+      "rate": 100
+    },
+    {
+      "habitId": "h_meditate",
+      "name": "Meditate 10 min",
+      "icon": "brain",
+      "color": "#f59e0b",
+      "scheduled": 7,
+      "done": 5,
+      "rate": 71
+    }
+  ]
+}

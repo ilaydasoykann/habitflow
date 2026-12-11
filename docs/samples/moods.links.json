@@ -1,0 +1,64 @@
+{
+  "links": [
+    {
+      "habitId": "h_run",
+      "habit": "Morning run",
+      "icon": "footprints",
+      "color": "#16a37a",
+      "moodWith": 4.4,
+      "moodWithout": 3.4,
+      "moodDiff": 1,
+      "energyDiff": 1,
+      "nWith": 23,
+      "nWithout": 8
+    },
+    {
+      "habitId": "h_meditate",
+      "habit": "Meditate 10 min",
+      "icon": "brain",
+      "color": "#f59e0b",
+      "moodWith": 4,
+      "moodWithout": 3.6,
+      "moodDiff": 0.4,
+      "energyDiff": -0.1,
+      "nWith": 33,
+      "nWithout": 20
+    },
+    {
+      "habitId": "h_water",
+      "habit": "Drink 2L water",
+      "icon": "droplet",
+      "color": "#14b8a6",
+      "moodWith": 3.9,
+      "moodWithout": 3.6,
+      "moodDiff": 0.3,
+      "energyDiff": 0.5,
+      "nWith": 48,
+      "nWithout": 5
+    },
+    {
+      "habitId": "h_study",
+      "habit": "Deep study session",
+      "icon": "code",
+      "color": "#8b5cf6",
+      "moodWith": 3.9,
+      "moodWithout": 3.8,
+      "moodDiff": 0.2,
+      "energyDiff": 0,
+      "nWith": 35,
+      "nWithout": 4
+    },
+    {
+      "habitId": "h_read",
+      "habit": "Read 20 pages",
+      "icon": "book",
+      "color": "#3b82f6",
+      "moodWith": 3.9,
+      "moodWithout": 3.8,
+      "moodDiff": 0,
+      "energyDiff": -0.1,
+      "nWith": 42,
+      "nWithout": 11
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "insights": [
+    {
+      "id": "best_habit-0",
+      "type": "best_habit",
+      "tone": "good",
+      "params": {
+        "habit": "Drink 2L water",
+        "icon": "droplet",
+        "rate": 100
+      }
+    },
+    {
+      "id": "weakest_habit-1",
+      "type": "weakest_habit",
+      "tone": "warn",
+      "params": {
+        "habit": "Meditate 10 min",
+        "icon": "brain",
+        "rate": 57
+      }
+    },
+    {
+      "id": "best_weekday-2",
+      "type": "best_weekday",
+      "tone": "good",
+      "params": {
+        "day": 1,
+        "rate": 85
+      }
+    },
+    {
+      "id": "worst_weekday-3",
+      "type": "worst_weekday",
+      "tone": "warn",
+      "params": {
+        "day": 5,
+        "rate": 68
+      }
+    },
+    {
+      "id": "week_delta-4",
+      "type": "week_delta",
+      "tone": "warn",
+      "params": {
+        "delta": -3,
+        "current": 80,
+        "previous": 83
+      }
+    },
+    {
+      "id": "mood_link-5",
+      "type": "mood_link",
+      "tone": "good",
+      "params": {
+        "habit": "Morning run",
+        "icon": "footprints",
+        "diff": 1,
+        "with": 4.4,
+        "without": 3.4
+      }
+    },
+    {
+      "id": "mood_link-6",
+      "type": "mood_link",
+      "tone": "good",
+      "params": {
+        "habit": "Meditate 10 min",
+        "icon": "brain",
+        "diff": 0.4,
+        "with": 4,
+        "without": 3.6
+      }
+    },
+    {
+      "id": "streak_milestone-7",
+      "type": "streak_milestone",
+      "tone": "info",
+      "params": {
+        "habit": "Meditate 10 min",
+        "icon": "brain",
+        "streak": 5,
+        "target": 7,
+        "left": 2
+      }
+    },
+    {
+      "id": "goal_close-8",
+      "type": "goal_close",
+      "tone": "good",
+      "params": {
+        "goal": "45-day water streak",
+        "percent": 82
+      }
+    },
+    {
+      "id": "goal_close-9",
+      "type": "goal_close",
+      "tone": "good",
+      "params": {
+        "goal": "40 deep study sessions",
+        "percent": 98
+      }
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "rec_hard_on_best_day-0",
+      "type": "rec_hard_on_best_day",
+      "params": {
+        "day": 1,
+        "worstDay": 5
+      }
+    },
+    {
+      "id": "rec_mood-1",
+      "type": "rec_mood",
+      "params": {
+        "habit": "Morning run"
+      }
+    }
+  ]
+}

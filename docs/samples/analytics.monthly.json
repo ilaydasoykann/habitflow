@@ -1,0 +1,283 @@
+{
+  "from": "2026-11-13",
+  "to": "2026-12-12",
+  "days": [
+    {
+      "date": "2026-11-13",
+      "scheduled": 5,
+      "done": 2,
+      "rate": 40
+    },
+    {
+      "date": "2026-11-14",
+      "scheduled": 3,
+      "done": 3,
+      "rate": 100
+    },
+    {
+      "date": "2026-11-15",
+      "scheduled": 4,
+      "done": 3,
+      "rate": 75
+    },
+    {
+      "date": "2026-11-16",
+      "scheduled": 5,
+      "done": 4,
+      "rate": 80
+    },
+    {
+      "date": "2026-11-17",
+      "scheduled": 4,
+      "done": 3,
+      "rate": 75
+    },
+    {
+      "date": "2026-11-18",
+      "scheduled": 5,
+      "done": 5,
+      "rate": 100
+    },
+    {
+      "date": "2026-11-19",
+      "scheduled": 4,
+      "done": 4,
+      "rate": 100
+    },
+    {
+      "date": "2026-11-20",
+      "scheduled": 5,
+      "done": 3,
+      "rate": 60
+    },
+    {
+      "date": "2026-11-21",
+      "scheduled": 3,
+      "done": 3,
+      "rate": 100
+    },
+    {
+      "date": "2026-11-22",
+      "scheduled": 4,
+      "done": 2,
+      "rate": 50
+    },
+    {
+      "date": "2026-11-23",
+      "scheduled": 5,
+      "done": 4,
+      "rate": 80
+    },
+    {
+      "date": "2026-11-24",
+      "scheduled": 4,
+      "done": 3,
+      "rate": 75
+    },
+    {
+      "date": "2026-11-25",
+      "scheduled": 5,
+      "done": 5,
+      "rate": 100
+    },
+    {
+      "date": "2026-11-26",
+      "scheduled": 4,
+      "done": 3,
+      "rate": 75
+    },
+    {
+      "date": "2026-11-27",
+      "scheduled": 5,
+      "done": 3,
+      "rate": 60
+    },
+    {
+      "date": "2026-11-28",
+      "scheduled": 3,
+      "done": 3,
+      "rate": 100
+    },
+    {
+      "date": "2026-11-29",
+      "scheduled": 4,
+      "done": 4,
+      "rate": 100
+    },
+    {
+      "date": "2026-11-30",
+      "scheduled": 5,
+      "done": 4,
+      "rate": 80
+    },
+    {
+      "date": "2026-12-01",
+      "scheduled": 4,
+      "done": 3,
+      "rate": 75
+    },
+    {
+      "date": "2026-12-02",
+      "scheduled": 5,
+      "done": 5,
+      "rate": 100
+    },
+    {
+      "date": "2026-12-03",
+      "scheduled": 4,
+      "done": 3,
+      "rate": 75
+    },
+    {
+      "date": "2026-12-04",
+      "scheduled": 5,
+      "done": 4,
+      "rate": 80
+    },
+    {
+      "date": "2026-12-05",
+      "scheduled": 3,
+      "done": 2,
+      "rate": 67
+    },
+    {
+      "date": "2026-12-06",
+      "scheduled": 4,
+      "done": 3,
+      "rate": 75
+    },
+    {
+      "date": "2026-12-07",
+      "scheduled": 5,
+      "done": 5,
+      "rate": 100
+    },
+    {
+      "date": "2026-12-08",
+      "scheduled": 4,
+      "done": 4,
+      "rate": 100
+    },
+    {
+      "date": "2026-12-09",
+      "scheduled": 5,
+      "done": 4,
+      "rate": 80
+    },
+    {
+      "date": "2026-12-10",
+      "scheduled": 4,
+      "done": 3,
+      "rate": 75
+    },
+    {
+      "date": "2026-12-11",
+      "scheduled": 5,
+      "done": 4,
+      "rate": 80
+    },
+    {
+      "date": "2026-12-12",
+      "scheduled": 3,
+      "done": 1,
+      "rate": 33
+    }
+  ],
+  "summary": {
+    "scheduled": 128,
+    "done": 102,
+    "rate": 80,
+    "activeDays": 30
+  },
+  "habits": [
+    {
+      "habitId": "h_run",
+      "name": "Morning run",
+      "icon": "footprints",
+      "color": "#16a37a",
+      "scheduled": 17,
+      "done": 13,
+      "rate": 76
+    },
+    {
+      "habitId": "h_read",
+      "name": "Read 20 pages",
+      "icon": "book",
+      "color": "#3b82f6",
+      "scheduled": 30,
+      "done": 23,
+      "rate": 77
+    },
+    {
+      "habitId": "h_water",
+      "name": "Drink 2L water",
+      "icon": "droplet",
+      "color": "#14b8a6",
+      "scheduled": 30,
+      "done": 30,
+      "rate": 100
+    },
+    {
+      "habitId": "h_study",
+      "name": "Deep study session",
+      "icon": "code",
+      "color": "#8b5cf6",
+      "scheduled": 21,
+      "done": 19,
+      "rate": 90
+    },
+    {
+      "habitId": "h_meditate",
+      "name": "Meditate 10 min",
+      "icon": "brain",
+      "color": "#f59e0b",
+      "scheduled": 30,
+      "done": 17,
+      "rate": 57
+    }
+  ],
+  "weekdays": [
+    {
+      "day": 0,
+      "rate": 75,
+      "scheduled": 16,
+      "done": 12
+    },
+    {
+      "day": 1,
+      "rate": 85,
+      "scheduled": 20,
+      "done": 17
+    },
+    {
+      "day": 2,
+      "rate": 81,
+      "scheduled": 16,
+      "done": 13
+    },
+    {
+      "day": 3,
+      "rate": 95,
+      "scheduled": 20,
+      "done": 19
+    },
+    {
+      "day": 4,
+      "rate": 81,
+      "scheduled": 16,
+      "done": 13
+    },
+    {
+      "day": 5,
+      "rate": 64,
+      "scheduled": 25,
+      "done": 16
+    },
+    {
+      "day": 6,
+      "rate": 80,
+      "scheduled": 15,
+      "done": 12
+    }
+  ]
+}
