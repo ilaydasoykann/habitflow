@@ -58,7 +58,7 @@ export default function NotificationBell() {
         {unread > 0 && <span className="absolute right-1.5 top-1.5 flex h-4 min-w-4 items-center justify-center rounded-full bg-danger px-1 text-[10px] font-bold text-white">{unread}</span>}
       </button>
       {open && (
-        <div className="absolute right-0 top-full z-50 mt-2 w-[min(22rem,calc(100vw-2rem))] animate-pop overflow-hidden rounded-2xl border border-line bg-surface shadow-pop">
+        <div className="fixed inset-x-4 top-[4.5rem] z-50 sm:absolute sm:inset-x-auto sm:right-0 sm:top-full sm:mt-2 sm:w-[22rem] animate-pop overflow-hidden rounded-2xl border border-line bg-surface shadow-pop">
           <div className="border-b border-line px-4 py-3 text-sm font-semibold">{t('notif.title')}</div>
           <ul className="max-h-80 overflow-y-auto">
             {items.length === 0 && <li className="px-4 py-8 text-center text-sm text-muted">{t('notif.empty')}</li>}
