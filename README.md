@@ -5,7 +5,7 @@ SE 3355 Web Programming final project. React + Tailwind frontend, Node/Express R
 | Part | Folder | Owner | Status |
 |---|---|---|---|
 | Frontend (complete) | `frontend/` | Person 1 | ✅ done — runs on a built-in mock API |
-| Backend + database | `backend/` | Person 2 | ⏳ implement `docs/API_CONTRACT.md` |
+| Backend + database | `backend/` | Person 2 | ✅ core done (see `backend/README.md`), analytics stubs left for Person 3 |
 | Analytics polish, integration, deploy | – | Person 3 | ⏳ |
 
 ## Run the frontend (no backend needed)
@@ -25,6 +25,8 @@ Demo account: click **"Try the live demo"** (90 days of data) or register a fres
 - [`docs/API_CONTRACT.md`](docs/API_CONTRACT.md) — every endpoint, validation rule, error shape, suggested DB tables
 - [`docs/ALGORITHMS.md`](docs/ALGORITHMS.md) — streak / XP / level / achievement / insight rules to re-implement
 - [`docs/samples/`](docs/samples) — real example JSON responses
+- [`backend/README.md`](backend/README.md) — run the API, folder map
+- [`docs/BACKEND_REPORT.md`](docs/BACKEND_REPORT.md) — report notes for the backend
 - [`docs/FRONTEND_REPORT.md`](docs/FRONTEND_REPORT.md) — draft report section for the frontend
 
 ## Connect the frontend to the real backend
