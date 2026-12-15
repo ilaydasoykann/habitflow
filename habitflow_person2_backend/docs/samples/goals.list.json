@@ -1,0 +1,43 @@
+{
+  "goals": [
+    {
+      "id": "g_run",
+      "title": "24 runs this season",
+      "type": "completions",
+      "habitId": "h_run",
+      "target": 24,
+      "startDate": "2026-10-29",
+      "deadline": "2026-12-22",
+      "current": 18,
+      "percent": 75,
+      "reached": false,
+      "daysLeft": 10
+    },
+    {
+      "id": "g_water",
+      "title": "45-day water streak",
+      "type": "streak",
+      "habitId": "h_water",
+      "target": 45,
+      "startDate": "2026-11-22",
+      "deadline": "2027-01-06",
+      "current": 37,
+      "percent": 82,
+      "reached": false,
+      "daysLeft": 25
+    },
+    {
+      "id": "g_study",
+      "title": "40 deep study sessions",
+      "type": "completions",
+      "habitId": "h_study",
+      "target": 40,
+      "startDate": "2026-10-13",
+      "deadline": "2027-01-11",
+      "current": 39,
+      "percent": 98,
+      "reached": false,
+      "daysLeft": 30
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-12",
+  "user": {
+    "id": "u1",
+    "name": "Demo User"
+  },
+  "xp": {
+    "total": 13700,
+    "level": 55,
+    "into": 200,
+    "needed": 250
+  },
+  "today": {
+    "scheduled": 3,
+    "done": 1,
+    "rate": 33
+  },
+  "week": {
+    "rate": 80,
+    "previousRate": 83
+  },
+  "bestStreak": {
+    "habit": "Drink 2L water",
+    "icon": "droplet",
+    "streak": 37
+  },
+  "mood": null,
+  "habits": [
+    {
+      "id": "h_run",
+      "name": "Morning run",
+      "icon": "footprints",
+      "color": "#16a37a",
+      "category": "fitness",
+      "difficulty": "hard",
+      "schedule": [
+        1,
+        3,
+        5,
+        0
+      ],
+      "minutes": 30,
+      "startDate": "2026-09-14",
+      "archived": false,
+      "createdAt": "2026-09-14",
+      "scheduledToday": false,
+      "doneToday": false,
+      "currentStreak": 0,
+      "longestStreak": 10,
+      "rate30": 76,
+      "totalCompletions": 39,
+      "xpIfDone": 62
+    },
+    {
+      "id": "h_read",
+      "name": "Read 20 pages",
+      "icon": "book",
+      "color": "#3b82f6",
+      "category": "learning",
+      "difficulty": "medium",
+      "schedule": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "minutes": 20,
+      "startDate": "2026-09-14",
+      "archived": false,
+      "createdAt": "2026-09-14",
+      "scheduledToday": true,
+      "doneToday": false,
+      "currentStreak": 1,
+      "longestStreak": 14,
+      "rate30": 77,
+      "totalCompletions": 63,
+      "xpIfDone": 44
+    },
+    {
+      "id": "h_water",
+      "name": "Drink 2L water",
+      "icon": "droplet",
+      "color": "#14b8a6",
+      "category": "health",
+      "difficulty": "easy",
+      "schedule": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "minutes": null,
+      "startDate": "2026-09-14",
+      "archived": false,
+      "createdAt": "2026-09-14",
+      "scheduledToday": true,
+      "doneToday": true,
+      "currentStreak": 37,
+      "longestStreak": 37,
+      "rate30": 100,
+      "totalCompletions": 79,
+      "xpIfDone": 50
+    },
+    {
+      "id": "h_study",
+      "name": "Deep study session",
+      "icon": "code",
+      "color": "#8b5cf6",
+      "category": "learning",
+      "difficulty": "hard",
+      "schedule": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minutes": 60,
+      "startDate": "2026-09-14",
+      "archived": false,
+      "createdAt": "2026-09-14",
+      "scheduledToday": false,
+      "doneToday": false,
+      "currentStreak": 15,
+      "longestStreak": 15,
+      "rate30": 90,
+      "totalCompletions": 56,
+      "xpIfDone": 90
+    },
+    {
+      "id": "h_meditate",
+      "name": "Meditate 10 min",
+      "icon": "brain",
+      "color": "#f59e0b",
+      "category": "mindfulness",
+      "difficulty": "easy",
+      "schedule": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "minutes": 10,
+      "startDate": "2026-09-14",
+      "archived": false,
+      "createdAt": "2026-09-14",
+      "scheduledToday": true,
+      "doneToday": false,
+      "currentStreak": 5,
+      "longestStreak": 8,
+      "rate30": 57,
+      "totalCompletions": 52,
+      "xpIfDone": 32
+    }
+  ],
+  "insights": [
+    {
+      "id": "best_habit-0",
+      "type": "best_habit",
+      "tone": "good",
+      "params": {
+        "habit": "Drink 2L water",
+        "icon": "droplet",
+        "rate": 100
+      }
+    },
+    {
+      "id": "weakest_habit-1",
+      "type": "weakest_habit",
+      "tone": "warn",
+      "params": {
+        "habit": "Meditate 10 min",
+        "icon": "brain",
+        "rate": 57
+      }
+    },
+    {
+      "id": "best_weekday-2",
+      "type": "best_weekday",
+      "tone": "good",
+      "params": {
+        "day": 1,
+        "rate": 85
+      }
+    }
+  ],
+  "totals": {
+    "completions": 289,
+    "habits": 5
+  }
+}

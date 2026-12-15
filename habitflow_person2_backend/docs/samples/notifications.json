@@ -1,0 +1,31 @@
+{
+  "notifications": [
+    {
+      "id": "goal-close-g_study",
+      "type": "goal_close",
+      "date": "2026-12-12",
+      "params": {
+        "goal": "40 deep study sessions",
+        "percent": 98
+      }
+    },
+    {
+      "id": "goal-close-g_water",
+      "type": "goal_close",
+      "date": "2026-12-12",
+      "params": {
+        "goal": "45-day water streak",
+        "percent": 82
+      }
+    },
+    {
+      "id": "risk-h_meditate",
+      "type": "streak_risk",
+      "date": "2026-12-12",
+      "params": {
+        "habit": "Meditate 10 min",
+        "streak": 5
+      }
+    }
+  ]
+}
