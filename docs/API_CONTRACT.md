@@ -122,9 +122,9 @@ Exact shapes: `docs/samples/analytics.*.json`.
 | `GET /api/notifications` | `{ notifications:[{id,type,date,params}] }` — computed on the fly, nothing stored. Types: `streak_risk`, `goal_reached`, `goal_close`, `achievement`. |
 
 ## Implementation status
-Implemented in `backend/` by Person 2. These answer with a **fixed example** for now (Person 3 replaces them with real calculations):
-`GET /api/analytics/weekly|monthly|heatmap|insights`, `GET /api/moods/links`, `GET /api/wrapped/weekly`, `GET /api/leaderboard/weekly` (real XP among made-up rivals), `POST /api/auth/demo` (signs in an empty demo user, no 90-day seed yet).
-`GET /api/analytics/overview` is real because the dashboard needs it.
+All endpoints are implemented in `backend/` with real calculations. Two details of the real backend:
+- `GET /api/leaderboard/weekly` ranks real users (top 20, plus your own row). The 5 sample rivals appear only for the demo user, and the demo user never appears on other boards.
+- `GET /api/analytics/heatmap` accepts at most 731 days (`400` above that).
 
 ## Suggested database tables (PostgreSQL / MySQL / SQLite — any)
 

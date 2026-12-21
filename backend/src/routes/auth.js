@@ -1,7 +1,11 @@
+import { randomUUID } from 'node:crypto'
 import { Router } from 'express'
 import bcrypt from 'bcryptjs'
-import { query } from '../db.js'
+import { query, transaction } from '../db.js'
+import { shift } from '../lib/dates.js'
 import { ApiError } from '../lib/errors.js'
+import { buildDemoState, DEMO_DAYS } from '../lib/seed.js'
+import { replaceState } from '../lib/state.js'
 import { EMAIL_RE } from '../lib/validate.js'
 import { requireAuth, signToken } from '../middleware/auth.js'
 
@@ -45,18 +49,28 @@ router.post('/login', async (req, res) => {
   res.json({ token: signToken(rows[0].id), user: publicUser(rows[0]) })
 })
 
-// TODO(Person 3): replace this stub with the real 90-day seeded demo (see frontend/src/services/seed.js).
-// For now it signs in the shared demo user with an empty account, so the "Try the live demo" button works.
+// "Try the live demo": one shared demo user, reset to a fresh 90-day history on every sign-in (see lib/seed.js).
 router.post('/demo', async (req, res) => {
   const lang = req.body?.lang === 'tr' ? 'tr' : 'en'
-  const { rows } = await query(
-    `INSERT INTO users (name, email, password_hash, prefs, is_demo, created_at)
-     VALUES ($1, $2, $3, $4, TRUE, $5)
-     ON CONFLICT (email) DO UPDATE SET prefs = users.prefs || $4::jsonb
-     RETURNING *`,
-    [lang === 'tr' ? 'Demo Kullanıcı' : 'Demo User', DEMO_EMAIL, bcrypt.hashSync(`demo-${Math.random()}`, 10), { lang, onboarded: true }, req.today],
-  )
-  res.json({ token: signToken(rows[0].id), user: publicUser(rows[0]) })
+  const state = buildDemoState(req.today, lang)
+  // Nobody can log in with this password: it is random and thrown away.
+  const hash = await bcrypt.hash(randomUUID(), 10)
+  const user = await transaction(async (db) => {
+    // The upsert also locks the demo user's row, so two visitors at once are handled one after the other.
+    const { rows } = await db.query(
+      `INSERT INTO users (name, email, password_hash, prefs, is_demo, created_at)
+       VALUES ($1, $2, $3, $4, TRUE, $5)
+       ON CONFLICT (email) DO UPDATE SET name = EXCLUDED.name, prefs = users.prefs || EXCLUDED.prefs, created_at = EXCLUDED.created_at
+       WHERE users.is_demo
+       RETURNING *`,
+      [lang === 'tr' ? 'Demo Kullanıcı' : 'Demo User', DEMO_EMAIL, hash, { lang, onboarded: true }, shift(req.today, -(DEMO_DAYS - 1))],
+    )
+    // Someone registered normally with the demo address: never overwrite (or sign into) a real account.
+    if (!rows[0]) throw new ApiError(409, 'The demo account is not available')
+    await replaceState(db, rows[0].id, state)
+    return rows[0]
+  })
+  res.json({ token: signToken(user.id), user: publicUser(user) })
 })
 
 router.get('/me', requireAuth, (req, res) => res.json(publicUser(req.user)))

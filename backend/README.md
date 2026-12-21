@@ -27,8 +27,8 @@ backend/
    ├─ config.js, db.js   env variables, connection pool + transaction helper
    ├─ middleware/        auth (JWT), errors (one error shape), clientDate (X-Client-Date)
    ├─ routes/            auth, habits (+completions), goals, moods, misc (read-only endpoints)
-   ├─ lib/               engine.js (rules), state.js (DB → state), validate.js, dates.js
-   └─ stubs/             TEMPORARY fixed answers for Person 3's endpoints
+   ├─ lib/               engine.js (rules), state.js (DB → state), seed.js (demo data), validate.js, dates.js
+   └─ stubs/             old fixed example answers, no longer used
 ```
 
 ## How a write works (read this once, it explains every route)
@@ -37,6 +37,5 @@ backend/
 Undo deletes the log **and** its XP row. Locking + primary keys mean double taps can never pay twice.
 
 ## Status
-| Done (Person 2) | For Person 3 (currently stubs) |
-|---|---|
-| schema, auth (JWT+bcrypt), security, CRUD for habits/goals/moods, completions + XP/streak/level/badges, achievements, XP history, notifications, CSV export, `analytics/overview` | `analytics/weekly, monthly, heatmap, insights`, `moods/links`, `wrapped/weekly`, real `leaderboard/weekly`, real `auth/demo` seed |
+Every endpoint in `docs/API_CONTRACT.md` is implemented with real data (core by Person 2; analytics, mood links, wrapped, leaderboard and the demo seed by Person 3).
+`POST /api/auth/demo` resets the shared demo user to a fresh 90-day history on every sign-in.

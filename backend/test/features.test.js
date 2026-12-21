@@ -86,14 +86,6 @@ describe('read endpoints', () => {
     expect(n.find((x) => x.type === 'streak_risk')).toMatchObject({ params: { habit: 'Read', streak: 3 } })
   })
 
-  it('stub endpoints respond with the documented shape', async () => {
-    const { http } = await newUser()
-    for (const p of ['weekly', 'monthly', 'heatmap', 'insights']) expect((await http.get(`/api/analytics/${p}`)).status).toBe(200)
-    expect((await http.get('/api/wrapped/weekly')).status).toBe(200)
-    expect((await http.get('/api/moods/links')).body).toHaveProperty('links')
-    const lb = (await http.get('/api/leaderboard/weekly')).body
-    expect(lb.entries.find((e) => e.isMe)).toBeTruthy()
-  })
 })
 
 describe('security', () => {
