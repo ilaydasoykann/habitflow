@@ -1,10 +1,9 @@
 import { Router } from 'express'
 import { query, transaction } from '../db.js'
 import { ApiError } from '../lib/errors.js'
-import { applyMood } from '../lib/engine.js'
+import { applyMood, moodLinks } from '../lib/engine.js'
 import { dateRange, isRealDate } from '../lib/validate.js'
 import { loadState, lockUser } from '../lib/state.js'
-import { stub } from '../stubs/index.js'
 
 const router = Router()
 
@@ -17,8 +16,10 @@ router.get('/', async (req, res) => {
   res.json({ moods: rows.map((r) => ({ date: r.entry_date, mood: r.mood, energy: r.energy, note: r.note })) })
 })
 
-// TODO(Person 3): real mood ↔ habit correlation (ALGORITHMS.md §7). Must stay ABOVE '/:date' so "links" is not read as a date.
-router.get('/links', stub('moods.links'))
+// Mood ↔ habit correlation (ALGORITHMS.md §7). Must stay ABOVE '/:date' so "links" is not read as a date.
+router.get('/links', async (req, res) => {
+  res.json({ links: moodLinks(await loadState(req.user.id), req.today) })
+})
 
 // Create or replace the mood entry of a day (one entry per day).
 router.put('/:date', async (req, res) => {

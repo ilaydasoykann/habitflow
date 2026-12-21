@@ -5,8 +5,8 @@ SE 3355 Web Programming final project. React + Tailwind frontend, Node/Express R
 | Part | Folder | Owner | Status |
 |---|---|---|---|
 | Frontend (complete) | `frontend/` | Person 1 | ✅ done — runs on a built-in mock API |
-| Backend + database | `backend/` | Person 2 | ✅ core done (see `backend/README.md`), analytics stubs left for Person 3 |
-| Analytics polish, integration, deploy | – | Person 3 | ⏳ |
+| Backend + database | `backend/` | Person 2 | ✅ done (see `backend/README.md`) |
+| Analytics, integration, deploy | – | Person 3 | analytics and integration ✅, deploy ⏳ |
 
 ## Run the frontend (no backend needed)
 
