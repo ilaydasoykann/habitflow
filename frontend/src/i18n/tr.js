@@ -357,7 +357,7 @@ export default {
   'lb.title': 'Haftalık sıralama',
   'lb.subtitle': 'Son 7 günde kazanılan XP',
   'lb.you': 'Sen',
-  'lb.note': 'Çevrimdışı modda rakipler örnek veridir. Tam arka uçla seni arkadaşlarınla sıralar.',
+  'lb.note': 'Demo hesabında rakipler örnek veridir. Kendi hesabında gerçek kullanıcılarla sıralanırsın.',
 
   // settings & report
   'settings.title': 'Ayarlar',

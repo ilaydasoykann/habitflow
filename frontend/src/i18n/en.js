@@ -357,7 +357,7 @@ export default {
   'lb.title': 'Weekly leaderboard',
   'lb.subtitle': 'XP earned in the last 7 days',
   'lb.you': 'You',
-  'lb.note': 'Rivals are sample data in offline mode. With the full backend this ranks you against your friends.',
+  'lb.note': 'Rivals are sample data in the demo account. With your own account you are ranked against real users.',
 
   // settings & report
   'settings.title': 'Settings',
