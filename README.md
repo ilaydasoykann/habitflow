@@ -46,5 +46,5 @@ frontend/src
 ```
 
 ## Deploy
-- **Frontend → Vercel**: root directory `frontend`, framework Vite, build `npm run build`, output `dist`. `vercel.json` already contains the SPA rewrite. Env: `VITE_USE_MOCK`, `VITE_API_URL`.
+- **Frontend → Vercel**: root directory `frontend`, framework Vite, build `npm run build`, output `dist`. `vercel.json` already contains the SPA rewrite. Env: `VITE_USE_MOCK` and `VITE_API_URL` come from `frontend/.env.production` (values set in the Vercel dashboard win over the file).
 - **Backend → Render** (Person 2/3): set `DATABASE_URL`, `JWT_SECRET`, `CORS_ORIGIN` as env vars (never commit secrets).
