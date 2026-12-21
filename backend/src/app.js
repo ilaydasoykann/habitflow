@@ -33,19 +33,21 @@ export function createApp() {
   app.use(express.json({ limit: '100kb' }))
   app.use(clientDate)
 
-  // Rate limits (switched off in tests). Login/register get a much stricter limit against password guessing.
+  // Rate limits (switched off in tests), counted per IP address. A whole classroom shares one address, so normal use
+  // must fit many people; only WRONG passwords count towards the strict login limit.
   if (!config.isTest) {
-    const limited = (limit, windowMs) =>
+    const limited = (limit, windowMs, options = {}) =>
       rateLimit({
         windowMs,
         limit,
         standardHeaders: true,
         legacyHeaders: false,
+        ...options,
         handler: (req, res) => res.status(429).json(body(429, 'Too many requests, please try again later')),
       })
-    app.use('/api/auth/login', limited(10, 15 * 60 * 1000))
-    app.use('/api/auth/register', limited(10, 60 * 60 * 1000))
-    app.use('/api', limited(600, 15 * 60 * 1000))
+    app.use('/api/auth/login', limited(10, 15 * 60 * 1000, { skipSuccessfulRequests: true }))
+    app.use('/api/auth/register', limited(60, 60 * 60 * 1000))
+    app.use('/api', limited(5000, 15 * 60 * 1000))
   }
 
   app.get('/health', (req, res) => res.json({ ok: true })) // for Render's health check
