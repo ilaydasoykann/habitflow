@@ -2,7 +2,8 @@
 // Set VITE_USE_MOCK=false (and VITE_API_URL) to run against the real Express API — no UI change needed.
 import { httpRequest } from './httpTransport'
 
-const USE_MOCK = import.meta.env.VITE_USE_MOCK !== 'false'
+// The mock is for local development only: the published site always uses the real API, whatever VITE_USE_MOCK says.
+const USE_MOCK = import.meta.env.DEV && import.meta.env.VITE_USE_MOCK !== 'false'
 let transport = httpRequest
 if (USE_MOCK) {
   // dynamic import keeps the mock + seed engine out of the production bundle when talking to the real API
